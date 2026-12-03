@@ -104,7 +104,7 @@ Zara-Compiler-2026-Group[X]/
 **Requirements:** Python 3.10 or later (no external libraries needed).
 
 ```bash
-git clone https://github.com/[ORG-OR-USER]/Zara-Compiler-2026-Group[X].git
+git clone https://github.com/LoneVoyce/Zara-Project-group.git
 cd Zara-Compiler-2026-Group[X]
 ```
 
