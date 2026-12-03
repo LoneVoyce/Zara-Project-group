@@ -105,7 +105,7 @@ Zara-Compiler-2026-Group[X]/
 
 ```bash
 git clone https://github.com/LoneVoyce/Zara-Project-group.git
-cd Zara-Compiler-2026-Group[X]
+cd Zara-project
 ```
 
 ## Running the Project
