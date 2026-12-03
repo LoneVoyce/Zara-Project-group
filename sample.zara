@@ -1,0 +1,29 @@
+// Zara sample program for Week 1 - variables and subprograms
+int count = 10;
+float price = 9.5;
+string name = "Zara";
+array<int> scores[5];
+stack<float> history;
+
+func int square(int n) {
+    int result = n * n;
+    return result;
+}
+
+func float average(int total, int items) {
+    float avg = total / items;
+    if (avg > 50) {
+        string grade = "pass";
+    } else {
+        string grade = "fail";
+    }
+    return avg;
+}
+
+func void process(int count) {
+    int i = 0;
+    for (i = 0; 5 > i; i = i - (0 - 1)) {
+        int temp = i * 2;
+    }
+    stack<int> local_stack;
+}
