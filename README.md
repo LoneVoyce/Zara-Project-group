@@ -11,7 +11,7 @@ Zara is a new programming language designed for this course project. This
 repository contains our group's compiler for Zara, built phase by phase over
 11 weeks. The compiler takes Zara source code and translates it, step by step,
 into low-level target instructions, reporting lexical, syntax and semantic
-errors along the way.
+errors along the way
 
 ## The Zara Language
 
